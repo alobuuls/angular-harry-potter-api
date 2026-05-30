@@ -1,0 +1,12 @@
+.ctn-characters {
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 70%;
+  gap: 1rem 2.5rem;
+  padding: 1rem;
+  margin-inline: auto;
+  text-align: center;
+}

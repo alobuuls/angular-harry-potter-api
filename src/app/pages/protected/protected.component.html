@@ -1,0 +1,45 @@
+<h1>
+  PROTECTED COMPONENT
+</h1>
+
+<form (ngSubmit)="sendData()" [formGroup]="formPostal">
+  <div>
+    <label>
+      Correo
+      <input formControlName="email" type="email" id="email">
+    </label>
+
+    <div [hidden]="formPostal.get('email')?.untouched">
+      <p class="error" *ngIf="formPostal.get('email')?.errors?.['required']">
+        El email es requerido
+      </p>
+
+      <p class="error" *ngIf="formPostal.get('email')?.errors?.['email']">
+        El email debe tener el formato correcto
+      </p>
+    </div>
+  </div>
+
+  <div>
+    <label>
+      Asunto
+      <input formControlName="subject" type="text">
+    </label>
+
+    <div [hidden]="formPostal.get('subject')?.untouched">
+      <p class="error" *ngIf="formPostal.get('subject')?.errors?.['required']">
+        El nit es requerido
+      </p>
+    </div>
+  </div>
+
+  <button type="submit" [disabled]="formPostal.invalid">
+    Send
+  </button>
+</form>
+
+<code>
+  <pre>
+    {{ formPostal.value | json }}
+  </pre>
+</code>

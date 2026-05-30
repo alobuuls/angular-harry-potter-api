@@ -1,0 +1,32 @@
+<input type="text" [formControl]="searchControl" placeholder="Buscar fruta...">
+
+<ng-container *ngIf="characters$ | async as ch">
+  <h1 *ngIf="ch.status === 'error'"> {{ ch.error?.message }} </h1>
+  <h1 *ngIf="ch.status === 'loading'"> Loading... </h1>
+
+  <div class="ctn-characters" *ngIf="ch.data">
+    <div *ngFor="let c of ch.data">
+      <p>
+        {{ c.name }}  - {{ c.gender | gender | titlecase }}
+      </p>
+
+      <img width="100" [src]="c.image" [alt]="c.name" [title]="c.name">
+    </div>
+  </div>
+</ng-container>
+
+<p>
+  {{ 'alo' | double }}
+</p>
+
+<p>
+  {{ 'cris' | double:true }}
+</p>
+
+<p>
+  {{ 'kkammayy' | double }}
+</p>
+
+<p>
+  {{ 'kkammayy' | double:true }}
+</p>
