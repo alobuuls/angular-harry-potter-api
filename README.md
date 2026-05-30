@@ -1,27 +1,175 @@
-# AngularProjectF
+# 🚀 Angular Harry Potter API
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 12.2.18.
+Application developed with Angular 12 that consumes external APIs to display information about Harry Potter characters.
 
-## Development server
+It allows users to browse characters, perform reactive searches, use route guards, HTTP interceptors, and custom pipes while following Angular best practices and modular architecture principles.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+## ⚙️ System Requirements
 
-## Code scaffolding
+Before running the project, make sure you have installed:
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- 📦 Node.js: v14.21.3
+- 📦 npm: v6.14.18
+- 🅰️ Angular CLI: v12.x
 
-## Build
+## 🔍 Verify Installed Versions
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Run the following commands in your terminal:
 
-## Running unit tests
+```bash
+node -v
+npm -v
+ng version
+```
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## 🚀 Project Installation
 
-## Running end-to-end tests
+### 1️⃣ Clone the repository
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+```bash
+git clone git@github.com:alobuuls/angular-harry-potter-api.git
+cd angular-harry-potter-api
+```
 
-## Further help
+### 2️⃣ Install dependencies
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+```bash
+npm install
+```
+
+## ▶️ Run the Project
+
+```bash
+ng serve
+```
+
+Then open your browser at:
+
+```text
+http://localhost:4200
+```
+
+## 🧠 Project Architecture
+
+The project follows a modular Angular architecture.
+
+### 📦 CoreModule
+
+Contains:
+
+- Main navigation menu
+- Shared application functionality
+
+### 📦 CharactersModule
+
+Contains:
+
+- Character listing
+- Reactive search functionality
+- API integration
+
+### 📦 ProtectedModule
+
+Contains:
+
+- Protected routes
+- Route guards for navigation control
+
+### 📦 SharedModule
+
+Contains:
+
+- Custom pipes
+- Reusable resources
+
+### 📦 Services
+
+Responsible for:
+
+- Harry Potter API integration
+- Unsplash API integration
+- Centralized error handling
+
+## ⚙️ Main Features
+
+- 🧙 Harry Potter character listing
+- 🔍 Reactive search using RxJS
+- 📡 REST API consumption
+- ⏳ Loading, Success, and Error states
+- 🛡️ Route Guards
+- 🚫 Unsaved Changes Guard
+- 🔄 HTTP Interceptors
+- 🧩 Custom Pipes
+- 📋 Reactive Forms
+- ⚡ RxJS operators
+
+## 🛠️ Technologies Used
+
+- 🅰️ Angular 12
+- ⚡ TypeScript
+- 🔄 RxJS
+- 🌐 Angular HttpClient
+- 📋 Angular Reactive Forms
+- 🛡️ Angular Router
+- 🎨 HTML5
+- 🎨 CSS3
+
+## 📁 Project Structure
+
+```text
+src/
+├── app/
+│
+├── core/
+│   ├── menu/
+│   └── core.module.ts
+│
+├── guard/
+│   ├── auth.guard.ts
+│   └── form-unsaved.guard.ts
+│
+├── helpers/
+│   └── init-with-status.helper.ts
+│
+├── interceptors/
+│   ├── api-hp.interceptor.ts
+│   └── global-headers.interceptor.ts
+│
+├── interfaces/
+│   ├── hp.api.interface.ts
+│   └── stucture-data-api.interface.ts
+│
+├── pages/
+│   ├── characters/
+│   └── protected/
+│
+├── services/
+│   ├── hp.service.ts
+│   └── error-handler.service.ts
+│
+├── shared/
+│   ├── pipes/
+│   └── shared.module.ts
+│
+├── app.module.ts
+├── app.routes.ts
+└── app.routing.module.ts
+```
+
+## 🔥 Best Practices Implemented
+
+- Modular Angular architecture
+- Separation of concerns
+- Strong typing with TypeScript interfaces
+- Reactive Forms
+- Async Pipe usage
+- Route Guards
+- HTTP Interceptors
+- Reusable custom pipes
+- Loading state management
+- Reactive programming with RxJS
+- Reusable services
+
+## 📄 License
+
+This project is intended for educational purposes and is part of a personal portfolio.
