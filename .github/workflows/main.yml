@@ -16,7 +16,7 @@ jobs:
 
       - run: npm ci
 
-      - run: npx ng build --prod --base-href /harry-potter-api/
+      - run: npx ng build --prod --base-href /angular-harry-potter-api/
 
       - uses: peaceiris/actions-gh-pages@v3
         with:
